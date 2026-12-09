@@ -7,6 +7,7 @@
 #mia milliliani
 #Marila Guadalupe Zavala Peña
 #Victor Asahel Gutierrez Guerrero 
+
 #Rivas Mira Yaretzi Guadalupe
 #Vazquez Encenfe Angel de Jesus
 import mysql.connector
@@ -22,6 +23,8 @@ def conectar():
     ) 
     #Mario Ian
 #MIGUEL ANGEL SANCHEZ SALAZAR 
+
+
 # CODIGO PARA GUARDAR, CONSULTAR, ACTUALIZAR Y ELIMINAR REGISTROS EN LA BASE DE DATOS
 def guardar():
     con = conectar()
