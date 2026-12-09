@@ -3,6 +3,7 @@
 #zuri Naomi 
 #itzel Rosas Galván 
 #mia milliliani
+#Victor Asahel Gutierrez Guerrero 
 #Rivas Mira Yaretzi Guadalupe
 import mysql.connector
 import tkinter as tk
