@@ -1,0 +1,5 @@
+print("Jugar videojuegos")
+print("tomar fotografias de los paisajes")
+print("ver peliculas")
+print("bailar")
+print("Salir con mi familia")
