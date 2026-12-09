@@ -1,4 +1,5 @@
 #bestriz Adriana 
+#Astrid fernanda velazco aldama
 #cristian alberto bastida huerta
 #neri Paulette 
 #zuri Naomi 
