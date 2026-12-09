@@ -1,9 +1,10 @@
 #bestriz Adriana 
 #Astrid fernanda velazco aldama
+
 #cristian alberto bastida huerta
 #neri Paulette 
 #zuri Naomi 
-#itzel Rosas Galván 
+#itzel Rosas Galván
 #mia milliliani
 #Marila Guadalupe Zavala Peña
 #Victor Asahel Gutierrez Guerrero 
