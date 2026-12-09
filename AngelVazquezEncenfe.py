@@ -1,0 +1,6 @@
+print("Mis 5 pasatiempos favoritos son:")
+print("Jugar Videojuegos")
+print("Ver Series y peliculas")
+print("Leer")
+print("Tocar la guitarra")
+print("Escuchar Musica")
