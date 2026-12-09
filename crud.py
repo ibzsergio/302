@@ -3,7 +3,7 @@
 #zuri Naomi 
 #itzel Rosas Galván 
 #mia milliliani
-#mariela gudalupe zavla peña
+#Marila Guadalupe Zavala Peña
 #Victor Asahel Gutierrez Guerrero 
 #Rivas Mira Yaretzi Guadalupe
 #Vazquez Encenfe Angel de Jesus
