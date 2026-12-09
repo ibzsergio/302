@@ -1,0 +1,5 @@
+print("Escuchar Musica")
+print("Jugar Furbol")
+print("Jugar Videojuegos")
+print("Ir de Viaje")
+print("Trabajar")
