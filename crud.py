@@ -1,4 +1,5 @@
 #bestriz Adriana 
+#cristian alberto bastida huerta
 #neri Paulette 
 #zuri Naomi 
 #itzel Rosas Galván 
