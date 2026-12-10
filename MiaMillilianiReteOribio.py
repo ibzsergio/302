@@ -1,0 +1,5 @@
+print("Jugar videojuegos")
+print("ver tiktok")
+print("ver peliculas")
+print("platicar")
+print("Salir con mi novio")
